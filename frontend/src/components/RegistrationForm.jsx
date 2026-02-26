@@ -23,14 +23,13 @@ const RegistrationForm = () => {
     showModal,
     setShowModal,
     handleSubmit,
-    handleDelete,
     limitedUsers,
   } = useRegistrationForm();
 
   return (
     <div className="registration-container">
       <h2 style={{color:"#ff8000"}}>
-        CLOUDBLITZ <span style={{color:"#ffff"}} className="heading"> Student Registration</span>
+        StudentSphere <span style={{color:"#ffff"}} className="heading"> Student Registration</span>
       </h2>
 
       <form onSubmit={handleSubmit} className="form-container">
@@ -121,24 +120,11 @@ const RegistrationForm = () => {
                 <td>{user.branch}</td>
                 <td>{user.mobileNumber}</td>
                 <td>
-                  <button
-                    onClick={() => handleDelete(user.id)}
-                    style={{
-                      padding: "5px 10px",
-                      backgroundColor: "red",
-                      color: "white",
-                      border: "none",
-                      cursor: "pointer",
-                    }}
-                  >
-                    Delete
-                  </button>
-                </td>
               </tr>
             ))
           ) : (
             <tr>
-              <td colSpan="8" className="no-users">
+              <td colSpan="7" className="no-users">
                 No users registered yet
               </td>
             </tr>
